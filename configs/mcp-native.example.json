@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "n8n-native-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "supergateway",
+        "--sse",
+        "http://127.0.0.1:5678/mcp-server/http",
+        "--header",
+        "Authorization: Bearer REPLACE_WITH_YOUR_N8N_MCP_TOKEN"
+      ]
+    }
+  }
+}

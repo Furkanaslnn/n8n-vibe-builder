@@ -1,0 +1,12 @@
+# Local secrets & active configs (NEVER commit these)
+.env
+configs/mcp-community.json
+configs/mcp-native.json
+scripts/ssh-tunnel.sh
+scripts/ssh-tunnel.ps1
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
